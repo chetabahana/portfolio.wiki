@@ -27,6 +27,132 @@ __TOC__
 
 ===Pola===
 
+Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
+
+[[0#Skema|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
+
+Untuk itu kita perlu bahas cara ''[[publishing|menampilkan]]'' proses yang terjadi pada 114 angka² ini. Dimana kita petakan komposisi ''[[In/Out (IO)|https://github.com/chetabahana/chetabahana.github.io/wiki#Property]]'' dari titik² input dan ouput pada masing² objek. 
+
+[[1#Skema|<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png width=250>]]
+
+Nah '''''[[35#Pola|tigapuluh lima (35)]]''''' ini ada di angka '''17''' pada [[hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]] maka dia merupakan skema 3‘ dan 5‘. Namun hanya berupa pasangan '''in-out''' dari 5‘ dan 3‘ karena prosesnya berlanjut ke '''50 dan 68'''.
+
+Seperti sudah diuraikan sebelumnya pada struktur hexagon pada angka 50 ada '''[[68 dan 86|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''' dimana '''22''' selisihnya akan menjadi basis dari siklus 25 ke 43 dan 43 ke 71 sampai ke angka 114.
+
+Dari batas² angka yang menjadi patokan yaitu 35, 43, 50 dan 68 ini maka dengan prinsip serupa kita dapat kelompokkan angka² berdasarkan urutan dari prosesnya sebagai berikut:
+
+# '''input (12)''' mewakili polarisasi 12 via 1, 2 dan 11
+# '''query (15)''' mewakili polarisasi 15 via 12, 13 dan 14
+# '''result (19)''' mewakili polarisasi 15 ke 16 dan 16 ke 17
+# '''output (22)''' mewakili polarisasi 17 ke 29 kembali ke 12
+
+Karena basis 18 ke 30 adalah '''tujuhbelas (17)''' dan '''duapuluh sembilan (29)''', sedangkan basis 69 objek dari 29 adalah '''enampuluh delapan (68)''' maka jumlah karakter semuanya akan ada '''114''':
+
+; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
+
+[[<img src=https://user-images.githubusercontent.com/36441664/91359284-75214900-e81e-11ea-995f-fab5f3aa5180.png width=300>|https://github.com/chetabahana/chetabahana.github.io/wiki#prinsip]]
+
+<br>Hasilnya angka² akan tersusun dalam formasi ''[[delapanbelas (18)|https://github.com/chetabahana/chetabahana.github.io/wiki#Model]]'' sampai ''[[duapuluh sembilan (29)|https://github.com/chetabahana/chetabahana.github.io/wiki#Chart]]'' via angka silang ''[[43#Pola|43 ke 26]]'' dan ''[[50#Pola|50 ke 16]]''. Susunan ini saya terapkan berupa halaman² berikut:
+
+; 12 + (15 + 19) + 22 = (12 + 34) + 22 = 46 + 22 = 68
+
+```json
+
+Chetabahana Project
+
+1: Site
+2: Main
+3: Project
+4: Pratinjau
+5: Pola Dasar
+6: Bagan Kerja
+7: Field Tutorial
+8: Cloud Site API
+9: Google Ads API
+10: Cloud Tasks API
+11: Google Trends API
+{12}: Basis Implementasi
+
+Daftar Isi
+
+13: Beranda
+14: Dunia Internet
+    18: Situs Online
+    19: Project Online
+    20: Apa itu GitHub
+15: Programming
+    21: Cara Daftar
+        30: Personal
+        31: Organisasi
+    22: Implementasi
+        32: GitHub API
+        33: Fitur GitHub
+    23: Kenapa GitHub
+        34: GitHub Actions
+        35: Metoda GitHub
+16: Publishing
+    24: Program
+        36: Skema
+        37: API v3
+       {38}: API v4
+    25: Optimasi
+        39: Form
+        40: Plugin
+        41: Redirect
+        42: Sub Modul
+        43: Situs GitHub
+    26: Collections
+        44: Jekyll/Liquid
+        45: Size
+        46: Hooks
+        47: Big Size
+        48: Interface
+        49: Branching
+        50: Application
+{17}: Package
+    27: Bagan
+        51: Attribute
+        52: Artifacts
+        53: Method
+        54: Model
+        55: Trace
+        56: Track
+    28: Diagram
+        57: Flowchart
+        58: Sequence
+        59: Grammar
+        60: Channel
+        61: Route
+        62: Tree
+   {29}:Mapping
+        63: Sizing
+        64: Sorting
+        65: Listener
+        66: Looping
+        67: Capturing
+       {68}:Directions
+```
+
+Dari angka '''''[[0#Skema|13 sd 29]]''''' akan ada tepat '''17 angka'''. Kita silang ke 29 di '''[[50 ke 10|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''', maka jika kita hitung mulai angka 1 di 30 sd 9 di 38, lanjut '''10 di 17''', 11 di 27, dan 12 di 51 akan berujung '''''[[1#Skema|29 di 68]]'''''.
+
+[[2#Node|<img src=https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png>]]
+
+Demikian juga jika 17 dilanjut angka '''18 di 39''' maka berujung '''29 di 50'''. Silang ''[[17 dan 29|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]'' ini menjadi signifikan karena pada [[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]] angka '''''50 dan 68''''' ada di kotak yang sama. 
+
+Jadi keduanya hanya akan bertemu di dua (2) angka yaitu angka '''17 dan 27''' jika dihitung banyak angkanya adalah '''10 plus 1''' atau 11 karena selisihnya adalah ''[[10#Pola|sepuluh (10)]]''.
+
+; 27 - 17 = 10 = 11 - 1 
+
+[[0#Skema|<img src=https://user-images.githubusercontent.com/36441664/101999558-e70b9880-3d10-11eb-8de3-f36b83bb72e2.png width=500>]]
+
+<br>Kekurangan komposisi di dua (2) angka ini ditutup oleh ''[[Skema-12|https://github.com/chetabahana/chetabahana.github.io/wiki#Properti]]'' yaitu formasi ''dobel helix'' dari angka '''1 sd 12''' berlaku input ke angka dua (2) dari ''rangkap satu (1)'' atau ''[[11#Pola|sebelas (11)]]''.
+
+; Φ(12) + 11 = Φ(10+2) + 11 = 10² + 11 = 111
+
+[[1#Skema|<img src=https://user-images.githubusercontent.com/36441664/101999470-f50ce980-3d0f-11eb-9861-8a466e7ce2a5.jpg width=600>]]
+
+<br>Skema inilah yang saya maksud dengan '''[[111+3|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]]''' yang diproses via prima kembar ''11 dan 13'' dimana selisih di angka ''[[17 dan 29|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]'' merupakan formasi dasar dari projek ini yaitu ''[[12#Pola|duabelas (12)]]''.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/83189794-ade84e00-a15b-11ea-87ed-a4fec3d682b5.jpg >|https://github.com/MarketLeader/size/wiki]]
 
 ====Basis====
