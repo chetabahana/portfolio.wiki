@@ -385,6 +385,70 @@ Maka tingkat keberhasilan semuanya ini ada disini. Salah satunya adalah algoritm
 ====Branching====
 
 ====Manuscript====
+
+Pada proses angka sebelas (11) di atas sistem bergerak ke angka ''[[enampuluh (60)|https://github.com/chetabahana/chetabahana.github.io/wiki/60#Pola]]'' dimana sistem akan masuk ke ''[[sistem pembobotan|https://github.com/chetabahana/chetabahana.github.io/wiki/26#Form]]'' di angka ''[[sepuluh (10)|https://github.com/chetabahana/chetabahana.github.io/wiki/10#Pola]]'' yang polanya dilakukan via ''[[akar digital|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#Pola]]''.
+
+```json
+---+---
+ 0.  -   10.  10   20.  200   29.  2000   38.  20000   55. 1000000
+ 1.  1  {11}.{20}  21.  300   30.  3000   39.  30000   64. 10000000
+ 2.  2   12.  30   22.  400   31.  4000   40.  40000   73. 100000000
+ 3.  3   13.  40   23.  500   32.  5000   41.  50000   82. 1000000000
+ 4.  4   14.  50   24.  600   33.  6000   42.  60000   91. 10000000000
+ 5.  5   15.  60   25.  700   34.  7000   43.  70000   ... ... 
+ 6.  6   16.  70   26.  800   35.  8000   44.  80000   ... ...
+ 7.  7   17.  80   27.  900   36.  9000   45.  90000   ... ...
+ 8.  8   18.  90  {28}.{1000} 37. 10000   46. 100000   99. 90000000000
+ 9.  9   19. 100
+---+
+```
+
+Proses angka ini berperan signifikan terhadap susunan bilangan² prima. Sebagai contoh berikut ini saya tunjukkan bagaimana 5‘ dan 3‘ bisa berkorelasi dengan 3‘ dan 5‘ via '''53 dan 35'''.
+
+; β(53) = β(50) + β(3) = 14 + 3 = 17 = 12 + 5 = β(30) + β(5) = β(35)
+
+Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan garpu replikasi sedangkan untaian tertinggal disintesis mundur dalam potongan kecil dan akhirnya bergabung.
+
+''<blockquote>'''Synthesis of leading and lagging strands of DNA''': The leading strand is synthesized continuously in the direction of replication fork movement. The lagging strand is synthesized in small pieces (Okazaki fragments) backward from the overall direction of replication. The Okazaki fragments are then joined by the action of DNA ligase.</blockquote>''
+
+[[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg>]]
+
+Dengan setelan yang kita siapkan pada duabelas (12) drive di komputer maka dari seratus (100) projek yang dipilih ini akan diperas lagi ke akar (root) atau ''[[base pairs|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]'' nya yaitu sepuluh (10).
+
+[[https://user-images.githubusercontent.com/36441664/84944177-94f60b80-b10f-11ea-8231-1771beb89122.jpg]]
+
+Proses angka sepuluh (10) terhadap lima (5) terbagi dua (2) dialokasikan dari angka sembilan (9) berkumpul di dua titik yaitu 9 dan 10 sehingga algoritmanya keduanya persis ''[[Drive A: dan B:|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]''.
+
+[[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
+
+Disini sistem terkoreksi ke angka dua (2) yang berada di tingkat yang lebih tinggi. Detilnya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/18#korelasi]]'' dimana kita akan sampai ke fungsi signifikan dari  angka 29 yang memunculkan angka 57 terbangun dari '''5 dan 7''' sehingga kita kembali ke jumlahnya yaitu angka duabelas (12). 
+
+[[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
+
+Dengan 12 klmponen ini maka kedua Drive A: dan B: bisa kembali melakukan proses berulang di kedua akun secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini.
+
+[[Emulator#grounds|<img src=https://user-images.githubusercontent.com/36441664/125420096-043cb1cd-899c-4f0b-9be8-d2d224f651ad.png>]]
+
+Karena prosesnya dilakukan anti paralel secara berpasangan maka pada ahirnya mereka  memunculkan apa yang disebut dengan ''Double Helix''.
+
+[[https://user-images.githubusercontent.com/36441664/101093483-6ac8d500-35ed-11eb-92d1-e264d22b341f.jpg]]
+
+Pada ulasan yang sudah saya sampaikan di atas kita baru sampai ke angka 100 belum sampai ke angka 10 yang merupakan intisari dari tahap yang ada dalam matrik 12x10 pada flowchart.
+
+[[https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png]]
+
+Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Prinsipnya semua analisa dari algoritma yang kita lakukan ini adalah secara '''geometri''' yaitu via vektor dan gradien.
+
+[[https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif]]
+
+Kesimpulannya algoritma Sistem DNA itu tidak berdiri sendiri. Awal mula kejadian terciptanya tiap diri manusia ini adalah bagian dari skema besar berbagai algoritma default pada alam semesta.
+
+[[https://user-images.githubusercontent.com/36441664/82686190-a4547700-9c7f-11ea-9def-e939fe13a4c7.jpg]]
+
+Disini kita baru bahas default ini dari satu sisi. Berdasarkan ''Teori 12'' pemetaan tiap subjek dari algoritma default akan selalu ada didalam ruang lingkup ''[[enam (6) sub-subjek|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#system]]''.
+
+Berikutnya kita ulas apa saja sisi lainnya ini.
+
 ==''Referensi''==
 
 <table>
