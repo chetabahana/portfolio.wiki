@@ -23,11 +23,11 @@ __TOC__
 
 ==Skema==
 
-[[https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png]]
-
 [[https://user-images.githubusercontent.com/36441664/134038299-26363a93-01bd-407b-b9c3-71205e38307a.png]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/93024501-41696000-f621-11ea-882b-59eb57d48d71.jpg width=100%>|https://github.com/chetabahana/chetabahana.github.io/wiki#chart]]
+
+[[https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png]]
 
 ===Pola===
 
