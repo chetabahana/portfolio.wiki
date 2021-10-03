@@ -23,14 +23,19 @@ __TOC__
 
 ==Skema==
 
+[[https://user-images.githubusercontent.com/36441664/135739553-1f894d2e-d534-4c49-b2a7-f9b3b7897018.jpg]]
+
+===Pola===
+
 [[https://user-images.githubusercontent.com/36441664/134038299-26363a93-01bd-407b-b9c3-71205e38307a.png]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/93024501-41696000-f621-11ea-882b-59eb57d48d71.jpg width=100%>|https://github.com/chetabahana/chetabahana.github.io/wiki#chart]]
 
 [[https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png]]
 
-===Pola===
+====Basis====
 
+====Frame====
 Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
 
 [[0#Skema|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
@@ -159,9 +164,6 @@ Jadi keduanya hanya akan bertemu di dua (2) angka yaitu angka '''17 dan 27''' ji
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83189794-ade84e00-a15b-11ea-87ed-a4fec3d682b5.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/29#pola]]
 
-====Basis====
-
-====Frame====
 ===Form===
 ====Shape====
 ====Profile====
