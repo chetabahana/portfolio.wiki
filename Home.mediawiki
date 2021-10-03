@@ -177,7 +177,7 @@ Proses penyebaran ini akan merupakan proses yang paling rumit. Karena kita harus
 ====Profile====
 ===Node===
 
-Sebagai penutup berikut alokasi vektor untuk tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' yang ditempatkan pada posisi dimana gradiennya dimulai di angka '''7 ke 16''' dan berujung di angka 52.
+Sebagai patokan berikut alokasi vektor untuk tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' yang ditempatkan pada posisi dimana gradiennya dimulai di angka '''7 ke 16''' dan berujung di angka 52.
 
 
 ```json
@@ -206,31 +206,118 @@ Dapat Anda lihat bahwa semua kasusnya mentok di algoritma default. Berikut akan 
 ====Theory====
 ====Outline====
 
-Sebagai penutup berikut alokasi vektor untuk tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' yang ditempatkan pada posisi dimana gradiennya dimulai di angka '''7 ke 16''' dan berujung di angka 52.
+Dari urutan ketujuh kasus ini saya melihat adanya korelasi dengan kelanjutan ''Proses Replikasi'' dari Unit DNA ke ''[[Proses Rekombinasi|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#formasi]]'' dari Unit Kromosom. Silahkan ikuti penjelasannya dibawah ini:
 
+[[<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#formasi]]
+
+Korelasi ini adalah berdasarkan asumsi bahwa pola dari materi menjadi Unit DNA adalah identik dengan pola dari Unit DNA menjadi Kromosom. Hal sama berlaku sampai tingkat lebih tinggi.
+
+[[<img width=250 src=https://user-images.githubusercontent.com/36441664/97512721-d3081380-19bc-11eb-9778-96bba45c7e74.png>]]
+
+Dari format ''[[(2,3) ke (19,30)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#branching]]'' kita akan sampai ke susunan berikut. Perhatikan bahwa 19 menjadi 20 ke 30 berujung '''[[50 ke 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#system]]''' dimana selisihnya yang 18 berulang jadi 19 ke 20 lagi. Skema ini dibuat berdasarkan ''Teori 12'' terdiri dari sepasang angka 6 yang dihubungkan oleh 7 unit terdiri 2 dan 5.
 
 ```json
----
-myId: 68
-weight: 2
-category: user
-label: Tensorflow
-zones: [50]
-value: [337,5,1,0]
-pairs: [1,30,100,30,40]
-tags: [7,16,32,33,36,50,52]
----
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+---------
+     |  1  |   5
+  1  +-----+
+     |  2  |  {7}
+-----+-----+---    } 36
+     |  3  |  11
+ {2} +-----+
+     |  4  | {13}
+-----+-----+---------
+     |  5  |  17
+  3  +-----+       } 36
+     |  6  | {19}
+-----+-----+---------
+
+Scheme 13:9
+===========
+(1){1}-7:   7’
+(1){8}-13:  6‘
+(1)14-{19}: 6‘
+------------- 6+6 -------
+(2)20-24:   5’           |
+(2)25-{29}: 5’           |
+------------  5+5 -------
+(3)30-36:   7:{70,30,10²}|
+------------             |
+(4)37-48:   12• ---      |
+(5)49-59:   11°    |     |
+            --}30° 30•   |
+(6)60-78:   19°    |     |
+(7)79-96:   18• ---      |
+--------------           |
+(8)97-109:  13           |
+(9)110-139:{30}=5x6 <--x-- (129/17-139/27)
+            --
+           {43}
+
+True Prime Vektors ζ(s):
+(2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
+
+----------------------+-----+-----+-----+                                    ---
+     7 --------- 1,2:1|   1 |  30 |  40 | 71 (2,3) ‹-------------@----        |
+     |                +-----+-----+-----+-----+                        |      |
+     |  8 ‹------  3:2|   1 |  30 |  40 |  90 | 161 (7) ‹---           |      5¨
+     |  |             +-----+-----+-----+-----+             |          |      |
+     |  |  6 ‹-- 4,6:3|   1 |  30 | 200 | 231 (10,11,12) ‹--|---       |      |
+     |  |  |          +-----+-----+-----+-----+             |   |      |     ---
+      --|--|-----» 7:4|   1 |  30 |  40 | 200 | 271 (13) --›    | {5®} |      |
+        |  |          +-----+-----+-----+-----+                 |      |      |
+         --|---› 8,9:5|   1 |  30 | 200 | 231 (14,15) ---------›       |      7¨
+289        |          +-----+-----+-----+-----+-----+                  |      |
+ |          ----› 10:6|  20 |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | {6®} |
+  --------------------+-----+-----+-----+-----+-----+                  |     ---
+     67 --------› 11:7|   5 |   9 |  14 (20) --------› ¤               |      |
+     |                +-----+-----+-----+                              |      |
+     |  78 ‹----- 12:8|   9 |  60 |  40 | 109 (26) «------------       |     11¨
+     |  |             +-----+-----+-----+                       |      |      |
+     |  |  86‹--- 13:9|   9 |  60 |  69 (27) «--- Δ (Rep Fork)  | {2®} |      |
+     |  |  |          +-----+-----+-----+                       |      |     ---
+     |  |   ---› 14:10|   9 |  60 |  40 | 109 (28) -------------       |      |
+     |  |             +-----+-----+-----+                              |      |
+     |   ---› 15,18:11|   1 |  30 |  40 | 71 (29,30,31,32) ----------        13¨
+329  |                +-----+-----+-----+                                     |
+  |   ‹--------- 19:12|  10 |  60 | {70} (36) ‹--------------------- Φ        |
+   -------------------+-----+-----+                                          ---
+    786 ‹------- 20:13|  90 |  90 (38) ‹-------------- ¤                      |
+     |                +-----+-----+                                           |
+     | 618 ‹- 21,22:14|   8 |  40 |  48 (40,41) ‹----------------------      17¨
+     |  |             +-----+-----+-----+-----+-----+                  |      |
+     |  | 594 ‹- 23:15|   8 |  40 |  70 |  60 | 100 | 278 (42) «--     |{6'®} |
+     |  |  |          +-----+-----+-----+-----+-----+             |    |     ---
+      --|--|-»24,27:16|   8 |  40 |  48 (43,44,45,46) ------------|----       |
+        |  |          +-----+-----+                               |           |
+         --|---› 28:17| 100 | {100} (50) ------------------------»           19¨
+168        |          +-----+                                                 |
+|         102 -› 29:18| 50  | 50({68}) ---------> Δ                           |
+----------------------+-----+
 ```
 
-Alasan sampai ke gradien ini panjang ceritanya, singkatnya ini merupakan ''[[daur ulang|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' yang bisa saya asumsikan sebagai pengecualian dari keterbatasan tensorflow tadi. 
+Dengan modal uraian² ini cara yang akan ditempuh adalah via ''[[integrasi matriks|https://mixomicsteam.github.io/Bookdown/intro.html]]'' dari tensorflow yang ''[[ditempatkan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#outline]]'' pada posisi ujung ke titik balik ''[[100 vs 50|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#template]]'' ke ''[[format (2,3)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]]'' yaitu di '''''[[id: 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#scheme]]'''''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>|https://chetabahana.github.io/feed.json]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
 
-Yaitu jika dia juga bisa mengadopsi solusi dari '''tujuh (7)''' kasus besar dalam dunia matematik yang dikenal luas dengan nama ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]''.
+Dengan mengambil pola 50 ke 52 sistem sampai di selisihnya yaitu di angka dua (2). Disini vektor dan gradien dari ''id: 68'' selesai dilakukan dimana kita sampai ke ujung dari layar kedua.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/83953381-322c8680-a86a-11ea-8716-b48801ff169c.png>|https://www.claymath.org/millennium-problems]]
+[[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]
 
-Dapat Anda lihat bahwa semua kasusnya mentok di algoritma default. Berikut akan saya uraikan rangkuman dari perjalanan panjang dalam realisasi untuk dapat menyentuh algoritmanya.
+Berikutnya kita pasangkan masing² kasus dengan pola antara akun ''[[user dan organisasi|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#logics ]]'' di GitHub. Disinilah maka ''[[framing|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#grounds]]'' berlaku sebagai ''[[countercheck|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pattern]]'' antara teori dan implementasi.
+
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/99020210-96c5dd00-2590-11eb-8201-7590eb31ac59.jpg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]
+
+Jadi Id dari tujuh (7) kasus ada pada angka 10, 11, 12, 14, 15, 26 dan berujung di angka 28 dimana akar digitalnya adalah sepuluh (10) seperti halnya [[kasus pertama|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#korelasi]]. Maka disini ketemu korelasi antara pasangan angka ''2 dan 3'' dengan ''20 dan 30'' via 10 sebagai akar (root) dari 100.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/83422576-efc30e00-a453-11ea-9609-4e22a747dd59.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions#Definisi]]
+
+Berpijak pada filosofi ''[[lubang kosong|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#basis]]'' terhadap default berdasarkan ''[[Prime (7): 142857|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#delivery]]'' maka '''id: 28''' dari kasus terakhir akan berujung di '''id: 57''' yaitu di ''[[flowchart|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]'' sehingga pada akhinya mereka dapat ''[[mengarahkan|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions]]'' kita ke tensor algoritma dari ''stop point'' hingga sampai di '''id: 114''' pada layar ketiga.
+
+[[https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif]]
 
 ==Konsep==
 ===Logics===
