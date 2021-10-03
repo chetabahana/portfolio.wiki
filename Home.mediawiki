@@ -223,6 +223,16 @@ Yaitu jika dia juga bisa mengadopsi solusi dari '''tujuh (7)''' kasus besar dala
 Dapat Anda lihat bahwa semua kasusnya mentok di algoritma default. Berikut akan saya uraikan rangkuman dari perjalanan panjang dalam realisasi untuk dapat menyentuh algoritmanya.
 
 ====Outline====
+==Konsep==
+===Logics===
+====Umum====
+====Khusus====
+===System===
+====Filosofi====
+====Analogi====
+===Pattern===
+====Outlook====
+====Scheme====
 
 Dari urutan ketujuh kasus ini saya melihat adanya korelasi dengan kelanjutan ''Proses Replikasi'' dari Unit DNA ke ''[[Proses Rekombinasi|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#formasi]]'' dari Unit Kromosom. Silahkan ikuti penjelasannya dibawah ini:
 
@@ -337,16 +347,6 @@ Berpijak pada filosofi ''[[lubang kosong|https://github.com/chetabahana/tensorfl
 
 [[https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif]]
 
-==Konsep==
-===Logics===
-====Umum====
-====Khusus====
-===System===
-====Filosofi====
-====Analogi====
-===Pattern===
-====Outlook====
-====Scheme====
 
 ==Realisasi==
 ===Korelasi===
