@@ -206,6 +206,32 @@ Dapat Anda lihat bahwa semua kasusnya mentok di algoritma default. Berikut akan 
 ====Theory====
 ====Outline====
 
+Sebagai penutup berikut alokasi vektor untuk tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' yang ditempatkan pada posisi dimana gradiennya dimulai di angka '''7 ke 16''' dan berujung di angka 52.
+
+
+```json
+---
+myId: 68
+weight: 2
+category: user
+label: Tensorflow
+zones: [50]
+value: [337,5,1,0]
+pairs: [1,30,100,30,40]
+tags: [7,16,32,33,36,50,52]
+---
+```
+
+Alasan sampai ke gradien ini panjang ceritanya, singkatnya ini merupakan ''[[daur ulang|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' yang bisa saya asumsikan sebagai pengecualian dari keterbatasan tensorflow tadi. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>|https://chetabahana.github.io/feed.json]]
+
+Yaitu jika dia juga bisa mengadopsi solusi dari '''tujuh (7)''' kasus besar dalam dunia matematik yang dikenal luas dengan nama ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/83953381-322c8680-a86a-11ea-8716-b48801ff169c.png>|https://www.claymath.org/millennium-problems]]
+
+Dapat Anda lihat bahwa semua kasusnya mentok di algoritma default. Berikut akan saya uraikan rangkuman dari perjalanan panjang dalam realisasi untuk dapat menyentuh algoritmanya.
+
 ==Konsep==
 ===Logics===
 ====Umum====
