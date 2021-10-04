@@ -122,8 +122,6 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
 
 Jika Anda jeli maka pemetaan [[Angka Chart|https://github.com/chetabahana/chetabahana.github.io/wiki#chart]] dengan basis [[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]] ini akan nampak kaitan dengan ''[[Skema-12|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]]'' yaitu berupa proses transformasi '''''12 ke 21''''' via '''''13 ke 16 dan 19 ke 114'''''.
 
-Jadi Anda bisa lihat bahwa semua penempatan angka² ini adalah presisi dimana skema '''in-out''' dari bilangan² berlangsung pada setiap angka dari awal sampai akhir.
-
 ====Frame====
 
 Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
@@ -253,6 +251,8 @@ Jadi keduanya hanya akan bertemu di dua (2) angka yaitu angka '''17 dan 27''' ji
 <br>Skema inilah yang saya maksud dengan '''[[111+3|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]]''' yang diproses via prima kembar ''11 dan 13'' dimana selisih di angka ''[[17 dan 29|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]'' merupakan formasi dasar dari projek ini yaitu ''[[12#Pola|duabelas (12)]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83189794-ade84e00-a15b-11ea-87ed-a4fec3d682b5.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/29#pola]]
+
+Jadi Anda bisa lihat bahwa semua penempatan angka² ini adalah presisi dimana skema '''in-out''' dari bilangan² berlangsung pada setiap angka dari awal sampai akhir.
 
 ===Form===
 ====Shape====
