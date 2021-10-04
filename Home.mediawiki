@@ -53,6 +53,24 @@ Collect all loops:
 
 ====Basis====
 
+Nah ini terjawab dengan susunan bilangan prima pada hexagon seperti tampak berikut ini. Anda bisa dapatkan detilnya dengan menelusuri kata kunci ''[[Ulam Prime Hexagon|https://www.google.com/search?q=ulam+prime+hexagon&tbm=isch]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/93342414-87106d80-f859-11ea-95bf-7c60432cf5ee.png width=600>|https://upload.wikimedia.org/wikipedia/commons/8/8e/Hexgrid_prime_number_sprial.svg]]
+
+Fenomena angka ini sejatinya terjadi secara alamiah berdasarkan karakter angka². Seperti yang sudah dibahas di ''[[Home#Orientasi|Pratinjau]]'', menurut saya skema dibawah ini adalah yang paling mendekati.
+
+; 6 x 114 - 30 - 30 - 5 = 619 = 114th prime
+
+[[Home#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg width=700>]]
+
+<br>Sebenarnya dia bahas ''[[soal market|https://en.wikipedia.org/wiki/William_Delbert_Gann#Practical_examples]]'' namun skema dari angka² yang tercantum mengarah ke apa yang sudah kita bahas di atas utamanya yang berhubungan dengan 101, 192, dan 619.
+
+# Angka proses 96 ada di ujung angka 1 dan urut ''96,68,73,74,1'' dalam sebidang,
+# Angka '''(1,9,2)''' berada dalam satu segitiga yang tidak terpisah oleh angka lain,
+# Angka 6, 18, 36, 60, 90 atau 91 - 1, 126, 168 atau 100 + 68, dan 6³ atau 216,
+# Angka '''(6,1,9)''' ada pada satu garis dengan 23, 43, 101, 139, 289 atau 17².
+
+Dengan menyertakan basis angka ''6 ke 36'' dari formasi ''True Prime Pairs'' maka kita akan sampai ke konfigurasi sistem secara keseluruhan:
 
 ```json
 True Prime Pairs:
