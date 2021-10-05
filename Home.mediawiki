@@ -27,6 +27,8 @@ __TOC__
 
 [[https://user-images.githubusercontent.com/36441664/128634724-e450cdfc-6932-4dde-9190-a12355a11492.png]]
 
+Disini kita tidak akan mengulas programnya. Anda dapat dengan mudah memahami cara kerjanya. Yang akan kita bahas adalah bagaimana fungsinya terhadap projek ini secara keseluruhan.
+
 ===Pola===
 
 [[https://user-images.githubusercontent.com/36441664/87958552-dea18f80-cadb-11ea-9499-6c2ee580a5ca.png]]
