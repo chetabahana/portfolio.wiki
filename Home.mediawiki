@@ -27,7 +27,7 @@ __TOC__
 
 [[https://user-images.githubusercontent.com/36441664/128634724-e450cdfc-6932-4dde-9190-a12355a11492.png]]
 
-Disini kita tidak akan mengulas programnya. Anda bisa dengan mudah memahami cara kerjanya. Yang akan kita bahas adalah bagaimana fungsinya terhadap projek ini secara keseluruhan.
+Disini kita tidak akan mengulas programnya. Anda bisa dengan mudah memahami [[cara kerjanya|https://www.chetabahana.com/konsep/portfolio/publicdocs.html#serving-public-documentation]]. Yang akan kita bahas adalah bagaimana fungsinya terhadap projek ini secara keseluruhan.
 
 ===Pola===
 
