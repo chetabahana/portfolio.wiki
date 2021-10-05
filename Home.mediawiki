@@ -475,7 +475,7 @@ Still far from production but at least it has a minimum error. This is the parti
 
 [[https://user-images.githubusercontent.com/36441664/88602920-fd84c080-d09d-11ea-970d-dd63c12221fc.png]]
 
-You may check the running code starting from [Sequence Diagram](https://chetabahana.github.io/#chetabahana-skema?pad=2) as shown below. Clicking on each of objects will turn to 6 (six) diagrams alltogether in the form of *[prime hexagon](https://www.hexspin.com/defining-the-prime-hexagon/)* then return to the same diagram.
+You may check the running code starting from [[Sequence Diagram|https://chetabahana.github.io/#chetabahana-skema?pad=2]] as shown below. Clicking on each of objects will turn to 6 (six) diagrams alltogether in the form of [[prime hexagon|https://www.hexspin.com/defining-the-prime-hexagon/]] then return to the same diagram.
 
 [[<img src!https://user-images.githubusercontent.com/36441664/107134254-ee22e180-6922-11eb-9465-3dd64ebf7dca.png>|https://chetabahana.github.io/#chetabahana-skema?pad=2]]
 
