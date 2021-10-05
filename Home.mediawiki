@@ -426,51 +426,6 @@ Berpijak pada filosofi ''[[lubang kosong|https://github.com/chetabahana/tensorfl
 [[https://user-images.githubusercontent.com/36441664/135976077-0bbe2bbb-986a-4e36-89ea-5e5380f9f76f.jpg]]
 
 ===Korelasi===
-====Grounds====
-====Diagram====
-
-
-Dengan uraian² di atas maka kita dapat buat ''[[simulasi|https://chetabahana.github.io/feed.json]]''. Kita buat '''10 vs 12''' susunan angka sehingga output dari angka enam (6) ada di urutan ke empat (4). Detilnya bisa Anda simak ''[[disini|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Delegasi]]''.
-
-; Φ(11,13) = Φ(1,2,3) + Φ(4,2) = 123 + 42 = 165
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84945795-e43d3b80-b111-11ea-900a-f0b9236d7e69.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Delegasi]]
-
-Metoda ini adalah cara mengatur jumlah objek '''''6, 36, dan 72''''' dimana 6 berlaku sebagai subjek: 
-
-; 6 x (1 + 6 + (6 + 6)) = 6 + 36 + 72 = 114
-
-[[<img src=https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png>|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]]
-
-<br>Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind mapping|https://thesweetsetup.com/apps/best-mind-mapping-app/]]'' dimana subjek terbagi enam (6) bagian, setiap bagian terbagi lagi menjadi dua (2) sub² bagian.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
-
-Filosofi ini kita berlakukan pada pola angka enam (6) dimana kita setel process leading dengan 5 vs 6 blok ke objek 156 kemudian lagging vsecara simetris via blok 7 ke objek 165. 
-
-[[<img width=100% src=https://user-images.githubusercontent.com/36441664/104337162-c1e49280-5527-11eb-9625-12b95f568aa4.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Delegasi]]
-
-Skema ini mengadopsi fungsi dari '''Neurotransmitter''' yang diulas pada bahasan tentang ''[[Tensor-Kit#Pola|Tensor-Kit]]'' yaitu sebagai sistem transmisi dari tensor algoritma antar sel syaraf pada otak manusia.
-
-[[https://user-images.githubusercontent.com/36441664/123736293-1196fa80-d8cb-11eb-875c-2dc6cbda1d76.jpg]]
-
-Pada 10 baris pertama mewakili prinsip dasar dari projek. Skemanya diambil berdasarkan DOM Object via code html pada halaman dari repository utama yaitu angka satu (1) dan dua (2).
-
-[[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/18#diagram]]
-
-File system ini tidak langsung kita masukkan melainkan melalui padanan diagramnya di internet. Padanan ini yang kemudian kita buat dalam ''class² python''. Ini yang dialirkan ke tensorflow.
-
-[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#prinsip]]
-
-Tahapan ini merupakan proses yang paling rumit. Disini kita akan berurusan dengan detil daripada algoritma default dimana kita akan menterjemahkan bahasa default kedalam bahasa komputer. 
-
-[[https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png]]
-
-Maka tingkat keberhasilan semuanya ini ada disini. Salah satunya adalah algoritma dari siang dan malam hingga muncul atom² di muka bumi termasuk didalam tubuh yaitu Sistem DNA itu sendiri.
-
-===Template===
-====Package====
-
 Still far from production but at least it has a minimum error. This is the partial from the whole scheme of 168 and 618 that perform as Project Maps + Project Feed (M+F):
 
 [[https://user-images.githubusercontent.com/36441664/88602920-fd84c080-d09d-11ea-970d-dd63c12221fc.png]]
@@ -534,6 +489,51 @@ This release has mapped the primes to π(1000)=168 = 169-1 which hold the key of
 ```
 
 This mapping of 169-1 is provided in *[[json format|https://chetabahana.github.io/feed.json]] while the feeding  of 619-1 will be in [[xml format|https://chetabahana.github.io/feed.xml]].
+
+====Grounds====
+====Diagram====
+
+
+Dengan uraian² di atas maka kita dapat buat ''[[simulasi|https://chetabahana.github.io/feed.json]]''. Kita buat '''10 vs 12''' susunan angka sehingga output dari angka enam (6) ada di urutan ke empat (4). Detilnya bisa Anda simak ''[[disini|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Delegasi]]''.
+
+; Φ(11,13) = Φ(1,2,3) + Φ(4,2) = 123 + 42 = 165
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84945795-e43d3b80-b111-11ea-900a-f0b9236d7e69.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Delegasi]]
+
+Metoda ini adalah cara mengatur jumlah objek '''''6, 36, dan 72''''' dimana 6 berlaku sebagai subjek: 
+
+; 6 x (1 + 6 + (6 + 6)) = 6 + 36 + 72 = 114
+
+[[<img src=https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png>|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]]
+
+<br>Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind mapping|https://thesweetsetup.com/apps/best-mind-mapping-app/]]'' dimana subjek terbagi enam (6) bagian, setiap bagian terbagi lagi menjadi dua (2) sub² bagian.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+
+Filosofi ini kita berlakukan pada pola angka enam (6) dimana kita setel process leading dengan 5 vs 6 blok ke objek 156 kemudian lagging vsecara simetris via blok 7 ke objek 165. 
+
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/104337162-c1e49280-5527-11eb-9625-12b95f568aa4.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Delegasi]]
+
+Skema ini mengadopsi fungsi dari '''Neurotransmitter''' yang diulas pada bahasan tentang ''[[Tensor-Kit#Pola|Tensor-Kit]]'' yaitu sebagai sistem transmisi dari tensor algoritma antar sel syaraf pada otak manusia.
+
+[[https://user-images.githubusercontent.com/36441664/123736293-1196fa80-d8cb-11eb-875c-2dc6cbda1d76.jpg]]
+
+Pada 10 baris pertama mewakili prinsip dasar dari projek. Skemanya diambil berdasarkan DOM Object via code html pada halaman dari repository utama yaitu angka satu (1) dan dua (2).
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/18#diagram]]
+
+File system ini tidak langsung kita masukkan melainkan melalui padanan diagramnya di internet. Padanan ini yang kemudian kita buat dalam ''class² python''. Ini yang dialirkan ke tensorflow.
+
+[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#prinsip]]
+
+Tahapan ini merupakan proses yang paling rumit. Disini kita akan berurusan dengan detil daripada algoritma default dimana kita akan menterjemahkan bahasa default kedalam bahasa komputer. 
+
+[[https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png]]
+
+Maka tingkat keberhasilan semuanya ini ada disini. Salah satunya adalah algoritma dari siang dan malam hingga muncul atom² di muka bumi termasuk didalam tubuh yaitu Sistem DNA itu sendiri.
+
+===Template===
+====Package====
 
 ====Updating====
 ===Delivery===
