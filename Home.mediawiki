@@ -328,6 +328,10 @@ Filosofi ini kita berlakukan pada pola angka enam (6) dimana kita setel process 
 
 ====Theory====
 
+====Outline====
+
+==Konsep==
+
 Sebagai patokan berikut alokasi vektor untuk tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' yang ditempatkan pada posisi dimana gradiennya dimulai di angka '''7 ke 16''' dan berujung di angka 52.
 
 
@@ -358,11 +362,10 @@ Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset
 
 Proses penyebaran ini akan merupakan proses yang paling rumit. Karena kita harus otomatisasi akses dari installer ke komputer pada posisi yang tepat saat komputernya booting.
 
-====Outline====
-
-==Konsep==
-
 ===Logics===
+
+====Umum====
+====Khusus====
 
 Yaitu jika dia juga bisa mengadopsi solusi dari '''tujuh (7)''' kasus besar dalam dunia matematik yang dikenal luas dengan nama ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]''.
 
@@ -370,8 +373,6 @@ Yaitu jika dia juga bisa mengadopsi solusi dari '''tujuh (7)''' kasus besar dala
 
 Dapat Anda lihat bahwa semua kasusnya mentok di algoritma default. Berikut akan saya uraikan rangkuman dari perjalanan panjang dalam realisasi untuk dapat menyentuh algoritmanya.
 
-====Umum====
-====Khusus====
 ===System===
 ====Filosofi====
 ====Analogi====
