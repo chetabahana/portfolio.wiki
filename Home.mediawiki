@@ -258,6 +258,71 @@ Jadi Anda bisa lihat bahwa semua penempatan angka² ini adalah presisi dimana sk
 
 ===Form===
 ====Shape====
+
+Dengan itu Skema-12 disini adalah gabungan ''1 dan 11'' ke '''111''' sebagai jumlah objek sedemikian sehingga angka 12 menjadi orbit bulan di planet ke '''1+1+1''' atau '''ketiga (3)''' yaitu bumi. 
+
+[[https://user-images.githubusercontent.com/36441664/85060684-db12a400-b1cf-11ea-8f37-6b9b3bcab2f2.gif]]
+
+Maka disini terjadi korelasi angka 92 sebagai mirror dari 29 yang memiliki ''[[69#Pola|69 objek]]'' dimana selisih dengan 13 yaitu 56 memiliki ''[[56#pola|96 objek]]'' sehingga dengan 43 objek maka totalnya 139.
+
+Dari skema ini kita dapatkan transformasi '''[[139#Theory|2 dan 6]]''' dari Skema-12 ke Skema-34 yaitu angka '''12 ke 139''' seperti yang angkanya ditunjukan pada sisi kiri ke kanan dari bangun ''tetraktis''.
+
+; 139 = 34th prime =(2x17)th prime
+
+```json
+-----+-----+-----+-----+-----+
+ 19¨ |  1  | {2} |  3  |  4  | 4¤
+     +-----+-----+-----+-----+
+ 17¨ |  5  | {6} |  7  |  8  | 4¤
+     +-----+-----+-----+-----+
+ 12¨ |  9  | 10  |  2¤ (M dan F)
+     +-----+-----+-----+      
+ 11¨ | 11  |{12} | 13  | 3¤  <----------- d(11) = d(17+12)= d(29)
+     +-----+-----+-----+-----+                                        
+ 19¨ | 14  | 15  | 16  | 17  | 4¤    
+     +-----+-----+-----+-----+
+ 18¨ | 18  | 19  | 20  | 3¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 43¨ | 21  | 22  | 23  | 24  | 25  | 26  | 27  | 28  | 29  | 9¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+{139}|------------------------ 9' -------------------------|
+```
+
+Dengan adanya formasi ini Anda bisa lihat bahwa formasi 43 akan dibawa ke formasi 35 hasilnya secara keseluruhan adalah transformasi 5' dan 3' di blok 11 ke formasi 3' dan 5' di blok 43.
+
+; Φ((13,12),(12,18)) = Φ(13,((19,18),(18,43)) = Φ(13,37,61) = Φ(6,12,18)th prime
+
+```json
+-----+-----+-----+-----+-----+                                               ---
+ 19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤                                             |
+-----+-----+-----+-----+-----+                                                |
+ 17¨ | {5¨}| {3¨}|  2¨ |  7¨ | 4¤                                             |
+     +-----+-----+-----+-----+                                                |
+{12¨}|  6¨ |  6¨ |  2¤ (M dan F)                                              |
+     +-----+-----+-----+                                                     17¤
+ 11¨ |  3¨ | {3¨}| {5¨}| 3¤                                                   |
+-----+-----+-----+-----+-----+                                                |
+ 19¨ |  4¨ |  4¨ |  5¨ |  6¨ | 4¤                                             |
+     +-----+-----+-----+-----+                                               ---
+{18¨}|  5¨ |  5¨ |  8¨ | 3¤                                                   |
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+                 12¤
+ 43¨ | {3¨}| {5¨}|  5¨ | {5¨}| {3¨}|  7¨ | {5¨}| {3¨}|  7¨ | 9¤ (C1 dan C2)   |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+                 ---
+139¨ |-----  13¨  -----|------ 15¨ ------|------ 15¨ ------|
+     |  1     2     3  |  4     5     6  |  7     8     9  |
+                    Δ                 Δ                 Δ       
+```
+
+Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan garpu replikasi sedangkan untaian tertinggal disintesis mundur dalam potongan kecil dan akhirnya bergabung.
+
+''<blockquote>'''Synthesis of leading and lagging strands of DNA''': The leading strand is synthesized continuously in the direction of replication fork movement. The lagging strand is synthesized in small pieces (Okazaki fragments) backward from the overall direction of replication. The Okazaki fragments are then joined by the action of DNA ligase.</blockquote>''
+
+; 71 + 68 = 139
+
+[[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg>]]
+
+Filosofi ini kita berlakukan pada pola angka enam (6) dimana kita setel process leading dengan 5 vs 6 blok ke objek 156 kemudian lagging vsecara simetris via blok 7 ke objek 165. 
+
 ====Profile====
 ===Node===
 
