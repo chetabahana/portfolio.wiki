@@ -31,6 +31,8 @@ Disini kita tidak akan mengulas programnya. Anda bisa dengan mudah memahami [[ca
 
 ===Pola===
 
+====Basis====
+
 [[https://user-images.githubusercontent.com/36441664/87958552-dea18f80-cadb-11ea-9499-6c2ee580a5ca.png]]
 
 [[https://user-images.githubusercontent.com/36441664/134038299-26363a93-01bd-407b-b9c3-71205e38307a.png]]
@@ -53,7 +55,9 @@ Collect all loops:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png>|https://github.com/chetabahana/chetabahana.github.io/blob/5430d6faebd325c1816b5f5613ab9144c6a062b7/_layouts/feed.rb]]
 
-====Basis====
+====Frame====
+
+===Form===
 
 Nah ini terjawab dengan susunan bilangan prima pada hexagon seperti tampak berikut ini. Anda bisa dapatkan detilnya dengan menelusuri kata kunci ''[[Ulam Prime Hexagon|https://www.google.com/search?q=ulam+prime+hexagon&tbm=isch]]''.
 
@@ -124,7 +128,9 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
 
 Jika Anda jeli maka pemetaan [[Angka Chart|https://github.com/chetabahana/chetabahana.github.io/wiki#chart]] dengan basis [[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]] ini akan nampak kaitan dengan ''[[Skema-12|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]]'' yaitu berupa proses transformasi '''''12 ke 21''''' via '''''13 ke 16 dan 19 ke 114'''''.
 
-====Frame====
+====Shape====
+
+====Profile====
 
 Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
 
@@ -256,8 +262,9 @@ Jadi keduanya hanya akan bertemu di dua (2) angka yaitu angka '''17 dan 27''' ji
 
 Jadi Anda bisa lihat bahwa semua penempatan angka² ini adalah presisi dimana skema '''in-out''' dari bilangan² berlangsung pada setiap angka dari awal sampai akhir.
 
-===Form===
-====Shape====
+===Node===
+
+====Theory====
 
 Dengan itu Skema-12 disini adalah gabungan ''1 dan 11'' ke '''111''' sebagai jumlah objek sedemikian sehingga angka 12 menjadi orbit bulan di planet ke '''1+1+1''' atau '''ketiga (3)''' yaitu bumi. 
 
@@ -322,11 +329,6 @@ Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan g
 [[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg>]]
 
 Filosofi ini kita berlakukan pada pola angka enam (6) dimana kita setel process leading dengan 5 vs 6 blok ke objek 156 kemudian lagging vsecara simetris via blok 7 ke objek 165. 
-
-====Profile====
-===Node===
-
-====Theory====
 
 ====Outline====
 
