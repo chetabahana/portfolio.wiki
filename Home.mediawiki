@@ -680,6 +680,8 @@ Berikutnya kita ulas apa saja sisi lainnya ini.
 
 ==''Referensi''==
 
+* [[Allocate portfolio of 69 weight with id 29|https://github.com/chetabahana/chetabahana.github.io/pull/69]]
+
 <table>
   <thead>
     <tr>
