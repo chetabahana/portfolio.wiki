@@ -238,7 +238,7 @@ Daftar Isi
        {68}:Directions
 ```
 
-Dari angka '''''[[0#Skema|13 sd 29]]''''' akan ada tepat '''17 angka'''. Kita silang ke 29 di '''[[50 ke 10|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''', maka jika kita hitung mulai angka 1 di 30 sd 9 di 38, lanjut '''10 di 17''', 11 di 27, dan 12 di 51 akan berujung '''''[[1#Skema|29 di 68]]'''''.
+Dari angka '''''[[0#Skema|13 sd 29]]''''' akan ada tepat '''17 angka'''. Kita silang ke 29 di '''[[50 ke 10|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''', maka jika kita hitung mulai angka 1 di 30 sd 9 di 38, lanjut '''10 di 17''', 11 di 27, dan 12 di 51 akan berujung '''''[[1#Skema|29 di 68]]'''''.e
 
 [[2#Node|<img src=https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png>]]
 
@@ -680,7 +680,7 @@ Berikutnya kita ulas apa saja sisi lainnya ini.
 
 ==''Referensi''==
 
-* [[Allocate portfolio of 69 weight with id 29|https://github.com/chetabahana/chetabahana.github.io/pull/69]]
+* [[Reallocate weight of execution to portfolio|https://github.com/chetabahana/chetabahana.github.io/pull/69]]
 
 <table>
   <thead>
