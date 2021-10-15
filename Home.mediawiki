@@ -615,8 +615,6 @@ Maka tingkat keberhasilan semuanya ini ada disini. Salah satunya adalah algoritm
 ===Delivery===
 ====Branching====
 
-====Manuscript====
-
 Pada proses angka sebelas (11) di atas sistem bergerak ke angka ''[[enampuluh (60)|https://github.com/chetabahana/chetabahana.github.io/wiki/60#Pola]]'' dimana sistem akan masuk ke ''[[sistem pembobotan|https://github.com/chetabahana/chetabahana.github.io/wiki/26#Form]]'' di angka ''[[sepuluh (10)|https://github.com/chetabahana/chetabahana.github.io/wiki/10#Pola]]'' yang polanya dilakukan via ''[[akar digital|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#Pola]]''.
 
 ```json
@@ -659,6 +657,77 @@ Disini sistem terkoreksi ke angka dua (2) yang berada di tingkat yang lebih ting
 Dengan 12 klmponen ini maka kedua Drive A: dan B: bisa kembali melakukan proses berulang di kedua akun secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini.
 
 [[Emulator#grounds|<img src=https://user-images.githubusercontent.com/36441664/125420096-043cb1cd-899c-4f0b-9be8-d2d224f651ad.png>]]
+
+====Manuscript====
+
+```json
+     {
+            "id": 163,
+            "key": 104,
+            "pos": 163,
+            "count": null,
+            "weight": 6,
+            "title": "Portfolio",
+            "category": "section",
+            "value": [0,-1,19],
+            "frame": [6,1,10,1,20],
+            "feeds": [1,13,14],
+            "items": [
+                {
+                    "id": 129,
+                    "key": 85,
+                    "pos": 15,
+                    "root": 30,
+                    "count": 19,
+                    "weight": 1,
+                    "title": "Listener1",
+                    "category": null,
+                    "value": [0,-1,2],
+                    "feeds": [1,7,13,40,43,55,60,68,69],
+                    "items": []
+                },
+                {
+                    "id": 130,
+                    "key": 84,
+                    "pos": 16,
+                    "root": 200,
+                    "count": 22,
+                    "weight": 2,
+                    "title": "Listener2",
+                    "category": null,
+                    "value": [0,1,2],
+                    "feeds": [1,7,27,29,39,42,45,53,60],
+                    "items": []
+                },
+                {
+                    "id": 131,
+                    "key": 57,
+                    "pos": 17,
+                    "root": 8,
+                    "count": 24,
+                    "weight": 3,
+                    "title": "Listener3",
+                    "category": null,
+                    "value": [1,1,2],
+                    "feeds": [1,9,13,19,34],
+                    "items": []
+                },
+                {
+                    "id": 132,
+                    "key": 75,
+                    "pos": 18,
+                    "root": 10,
+                    "count": 25,
+                    "weight": 4,
+                    "title": "Listener4",
+                    "category": null,
+                    "value": [1,-1,2],
+                    "feeds": [1,6,14,22,27,30],
+                    "items": []
+                }
+            ]
+        },
+```
 
 Karena prosesnya dilakukan anti paralel secara berpasangan maka pada ahirnya mereka  memunculkan apa yang disebut dengan ''Double Helix''.
 
