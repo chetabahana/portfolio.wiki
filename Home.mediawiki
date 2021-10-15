@@ -57,6 +57,8 @@ Collect all loops:
 
 ====Frame====
 
+[[<img src=https://user-images.githubusercontent.com/36441664/137421873-67e8d176-5b7f-4e62-a9d1-62ac6688e3e3.png>|https://github.com/chetabahana/tensorflow/wiki/Algorithm#basis]]
+
 ===Form===
 
 Nah ini terjawab dengan susunan bilangan prima pada hexagon seperti tampak berikut ini. Anda bisa dapatkan detilnya dengan menelusuri kata kunci ''[[Ulam Prime Hexagon|https://www.google.com/search?q=ulam+prime+hexagon&tbm=isch]]''.
