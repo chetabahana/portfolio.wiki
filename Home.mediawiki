@@ -674,7 +674,7 @@ Dengan 12 klmponen ini maka kedua Drive A: dan B: bisa kembali melakukan proses 
             "feeds": [1,13,14],
             "items": [
                 {
-                    "id": 129,
+                    "id": {129},
                     "key": 85,
                     "pos": 15,
                     "root": 30,
@@ -687,7 +687,7 @@ Dengan 12 klmponen ini maka kedua Drive A: dan B: bisa kembali melakukan proses 
                     "items": []
                 },
                 {
-                    "id": 130,
+                    "id": {130},
                     "key": 84,
                     "pos": 16,
                     "root": 200,
@@ -700,7 +700,7 @@ Dengan 12 klmponen ini maka kedua Drive A: dan B: bisa kembali melakukan proses 
                     "items": []
                 },
                 {
-                    "id": 131,
+                    "id": {131},
                     "key": 57,
                     "pos": 17,
                     "root": 8,
@@ -713,7 +713,7 @@ Dengan 12 klmponen ini maka kedua Drive A: dan B: bisa kembali melakukan proses 
                     "items": []
                 },
                 {
-                    "id": 132,
+                    "id": {132},
                     "key": 75,
                     "pos": 18,
                     "root": 10,
