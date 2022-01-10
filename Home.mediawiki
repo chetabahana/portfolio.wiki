@@ -54,7 +54,7 @@ Collect all loops:
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png>|https://github.com/chetabahana/chetabahana.github.io/blob/5430d6faebd325c1816b5f5613ab9144c6a062b7/_layouts/feed.rb]]
-[[<img src=https://user-images.githubusercontent.com/36441664/148753689-393f80b1-5c4d-4d49-9ca8-738923b03e5a.png>|https://youtu.be/YlHsipGthm0]]
+[[<img src=https://user-images.githubusercontent.com/36441664/148753689-393f80b1-5c4d-4d49-9ca8-738923b03e5a.png>|https://youtube.com/playlist?list=PL_S8nmGoQ7q6wKXUG8HBqPzoAhRmVCmSJ]]
 
 ====Frame====
 
